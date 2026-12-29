@@ -44,7 +44,7 @@ artificial intelligence.
 
 ### StupidMahjong
 
-What happons when you have a graphics card and a dad who loves mahjon?
+What happons when you have a graphics card and a dad who loves mahjong?
 
 Dad got addicted to Mahjong Soul.<br>
 I got addicted to renting GPUs.<br>
