@@ -42,6 +42,14 @@ you implement every interesting paper you read.
 Preserving the linguistic heritage of an emotionally unstable
 artificial intelligence.
 
+### StupidMahjong
+
+What happons when you have a graphics card and a dad who loves mahjon?
+
+Dad got addicted to Mahjong Soul.<br>
+I got addicted to renting GPUs.<br>
+We’re both still trying to get out of the bottom ranks.<br>
+
 ## Scaling
 
 We are committed to scaling artificial stupidity as far as
