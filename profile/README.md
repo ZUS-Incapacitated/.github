@@ -23,7 +23,7 @@ problem of our time, and we are uniquely qualified to contribute to it.
 
 ## Research
 
-### NanoMind
+### [NanoMind](https://github.com/ZUS-Incapacitated/NanoMind)
 
 5,296 parameters. 196 words. One hungry Anna.
 
@@ -37,7 +37,7 @@ can significantly improve the dietary habits of a Transformer.
 An experimental language model exploring what happens when
 you implement every interesting paper you read.
 
-### SydneySay
+### [SydneySay](https://github.com/ZUS-Incapacitated/SydneySay)
 
 Preserving the linguistic heritage of an emotionally unstable
 artificial intelligence.
@@ -49,6 +49,12 @@ What happons when you have a graphics card and a dad who loves mahjong?
 Dad got addicted to Mahjong Soul.<br>
 I got addicted to renting GPUs.<br>
 We’re both still trying to get out of the bottom ranks.<br>
+
+### [ZUdonChessEngine](https://github.com/ZUS-Incapacitated/ZUdonChessEngine)
+
+An investigation into the suitability of social VR platforms as neural network inference frameworks.
+
+The results are concerningly positive.
 
 ## Scaling
 
